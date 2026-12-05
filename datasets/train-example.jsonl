@@ -1,0 +1,4 @@
+{"messages":[{"role":"user","content":"为什么同一颗星星看起来会闪烁？"},{"role":"assistant","content":"恒星的光在穿过地球大气层时会遇到温度和密度不同的空气，它的方向和强度不断发生微小变化，因此星星看起来会闪烁。"}]}
+{"messages":[{"role":"user","content":"请用一句话解释落日为什么偏红。"},{"role":"assistant","content":"日落时阳光穿过较厚的大气层，短波长的蓝光被散射得更多，到达眼睛的直射光就偏红了。"}]}
+{"messages":[{"role":"user","content":"What makes a shadow softer?"},{"role":"assistant","content":"A light source that looks larger from the object creates a wider region of partial shadow, making the shadow edge appear softer."}]}
+{"messages":[{"role":"user","content":"Explain how a seed germinates."},{"role":"assistant","content":"With water, oxygen and suitable warmth, a viable seed absorbs water and resumes growth. Usually the root emerges before the shoot."}]}

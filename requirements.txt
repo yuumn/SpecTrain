@@ -1,0 +1,5 @@
+torch>=2.9,<3
+transformers>=5.10.2,<6
+accelerate>=1.12,<2
+modelscope>=1.37.1,<2
+pyarrow>=15

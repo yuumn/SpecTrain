@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#292a24" />
+    <title>SpecTrain · 草稿模型工作台</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="#train" class="brand" aria-label="SpecTrain 训练工作台"
+        ><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>SpecTrain</a
+      >
+      <span class="brand-detail">草稿模型工作台</span>
+      <div class="connection" role="status"><i></i><span>正在连接</span></div>
+    </header>
+    <div class="layout">
+      <aside>
+        <nav aria-label="工作台导航"></nav>
+        <div class="device-summary" id="device-summary"></div>
+      </aside>
+      <main>
+        <section class="hero">
+          <div class="hero-content">
+            <h1></h1>
+            <p id="intro"></p>
+          </div>
+        </section>
+        <div id="notice" role="status" hidden></div>
+        <div id="workspace" aria-busy="true">正在读取工作台配置…</div>
+      </main>
+    </div>
+    <dialog id="detail">
+      <div class="dialog-head">
+        <h2>任务详情</h2>
+        <button type="button" aria-label="关闭任务详情" id="close-dialog">×</button>
+      </div>
+      <div id="detail-content"></div>
+    </dialog>
+  </body>
+</html>
