@@ -8,12 +8,12 @@ const esc = (value) =>
     (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c],
   );
 const pages = {
-  train: ["训练工作台", "使用目标模型的隐藏状态，训练并保存草稿模型。", "实验工作区", "⌁"],
-  eval: ["模型评测", "在指定数据集上验证草稿模型的接收长度与逐位置接收率。", "实验工作区", "≋"],
-  "data-train": ["训练数据集", "从 ModelScope 下载训练数据集，查看本地可用文件。", "数据管理", "▤"],
-  "data-eval": ["评测数据集", "从 ModelScope 下载评测数据集，管理基准评测输入。", "数据管理", "▥"],
-  "history-train": ["训练记录", "查看历次训练的参数、优化指标与显存记录。", "历史记录", "◷"],
-  "history-eval": ["评测记录", "比较各数据集的接收指标，查看逐位置统计。", "历史记录", "◴"],
+  train: ["训练工作台", "使用目标模型的隐藏状态，训练并保存草稿模型。", "实验工作区"],
+  eval: ["模型评测", "在指定数据集上验证草稿模型的接收长度与逐位置接收率。", "实验工作区"],
+  "data-train": ["训练数据集", "从 ModelScope 下载训练数据集，查看本地可用文件。", "数据管理"],
+  "data-eval": ["评测数据集", "从 ModelScope 下载评测数据集，管理基准评测输入。", "数据管理"],
+  "history-train": ["训练记录", "查看历次训练的参数、优化指标与显存记录。", "历史记录"],
+  "history-eval": ["评测记录", "比较各数据集的接收指标，查看逐位置统计。", "历史记录"],
 };
 const statusNames = {
   queued: "排队中",
@@ -108,7 +108,7 @@ function nav() {
           .filter(([, p]) => p[2] === group)
           .map(
             ([k, p]) =>
-              `<a href="#${k}" class="nav-link ${k === page ? "active" : ""}" ${k === page ? 'aria-current="page"' : ""}><span class="nav-icon" aria-hidden="true">${p[3]}</span>${p[0]}</a>`,
+              `<a href="#${k}" class="nav-link ${k === page ? "active" : ""}" ${k === page ? 'aria-current="page"' : ""}>${p[0]}</a>`,
           )
           .join("")}</div>`,
     )
